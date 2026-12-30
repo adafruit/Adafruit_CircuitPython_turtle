@@ -888,7 +888,7 @@ class turtle:
         if self._logomode:
             self._angleOffset = 0
         else:
-            self._angleOffset = -fullcircle / 4
+            self._angleOffset = fullcircle / 4
 
     def degrees(self, fullcircle: float = 360) -> None:
         """Set angle measurement units, i.e. set number of "degrees" for
